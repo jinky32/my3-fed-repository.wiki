@@ -7,6 +7,7 @@
     - Text version
 
 - Typography
+    - Full version
 
 ­        - Headings
 
