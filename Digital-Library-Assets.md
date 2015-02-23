@@ -8,20 +8,21 @@
 
 - Typography
 
-­    - Headings
+­        - Headings
 
-­    - Body copy
+­        - Body copy
 
-­    - Lists
+­        - Lists
 
-­    - Link styles
+­        - Link styles
+
 - Colours
 
-­ Swatches
+        - Swatches
 
-­ Tints
+­        - Tints
 
-Icons
+- Icons
 
 ­ Iconfont set
 
