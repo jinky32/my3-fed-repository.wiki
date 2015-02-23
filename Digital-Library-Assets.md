@@ -8,8 +8,7 @@
 
 - Typography
     - Full version
-
-­        - Headings
+    - Headings
 
 ­        - Body copy
 
