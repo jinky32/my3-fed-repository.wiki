@@ -7,20 +7,14 @@
     - Text version
 
 - Typography
-    - Full version
     - Headings
-
-­        - Body copy
-
-­        - Lists
-
-­        - Link styles
+    - Body copy
+    - Lists
+    - Link styles
 
 - Colours
-
-        - Swatches
-
-­        - Tints
+    - Swatches
+    - Tints
 
 - Icons
 
