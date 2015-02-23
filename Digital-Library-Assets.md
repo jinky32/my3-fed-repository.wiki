@@ -33,22 +33,14 @@
 - Tables
     - Simple
     - Responsive
-
-Imagery
-
-­ Products
-
-­ Captioned
-
-Video
-
-­ Static embed
-
-­ Placeholder loop
-
-Misc?
-
-­ Billing pie charts
+-Imagery
+    - Products
+    - Captioned
+- Video
+    - Static embed
+    - Placeholder loop
+- Misc
+    - Billing pie charts
 
 Molecules
 
