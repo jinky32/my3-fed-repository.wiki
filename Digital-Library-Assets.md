@@ -17,12 +17,9 @@
     - Tints
 
 - Icons
-
-­ Iconfont set
-
-­ Extended set
-
-­ Circular modifier
+    - Iconfont set
+    - Extended set
+    - Circular modifier
 
 Forms
 
