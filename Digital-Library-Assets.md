@@ -1,21 +1,21 @@
 ## Atoms
 
-- Dinner with Yoda
+- Logo
 
-    - Bring DEET
+    - Full version
 
-    - **Bring Pepto**
+    - Text version
 
     - Dessert?
 
         - Wookie Pie
 
 - Stop by to see Anakin on Death Star
-* Logo
 
-­ + Full version
 
-­ + Text version 
+­ + 
+
+­ +  
  
  - test
 
