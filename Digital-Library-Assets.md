@@ -2,9 +2,11 @@
 
 * Logo
 
-­ * Full version
+­ + Full version
 
-­ * *Text version
+­ + Text version 
+ 
+ - test
 
 * Typography
 
