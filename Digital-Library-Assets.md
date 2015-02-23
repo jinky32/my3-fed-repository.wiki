@@ -6,30 +6,16 @@
 
     - Text version
 
-    - Dessert?
+- Typography
 
-        - Wookie Pie
+­    - Headings
 
-- Stop by to see Anakin on Death Star
+­    - Body copy
 
+­    - Lists
 
-­ + 
-
-­ +  
- 
- - test
-
-* Typography
-
-­ Headings
-
-­ Body copy
-
-­ Lists
-
-­ Link styles
-
-Colours
+­    - Link styles
+- Colours
 
 ­ Swatches
 
