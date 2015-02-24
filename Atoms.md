@@ -1,5 +1,3 @@
-## Atoms
-
 - Logo
 
     - Full version
