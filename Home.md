@@ -13,7 +13,7 @@ We have documented our [atoms](atoms) and [molecules](molecules) and will work w
 - web content management / operating system agnostic.
 
 ## Three’s Digital Library is not
-- a “styleguide” or “pattern library” to describe this resource - both have specific connotations and pre-formed      rules on how they work and are used.
+- a “styleguide” or “pattern library” - both have specific connotations and pre-formed      rules on how they work and are used.
 - a Content Management System (CMS) – for example Hybris, Fatwire etc
 - a server-side development framework
 - a programming language
