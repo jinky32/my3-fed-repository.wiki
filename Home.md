@@ -3,14 +3,14 @@ Digital Library is the name given to the resource containing all the elements of
 We have documented our [atoms](atoms) and [molecules](molecules) and will work with other teams to build these out into organisms, pages and templates as the project evolves and as business requirements dictate.
 
 ## Three’s Digital Library is
-    - in conformance with the principles of Atomic design: http://patternlab.io/about.html.
-    - the “Look and feel” of Three’s digital presences
-    - the layout, fonts, colours and graphics of Three’s digital presences
-    - a“front-end”, “client-side” framework
-    - a CSS framework and a set of HTML markup patterns
-    - visual design components and patterns
-    - a visual language for Three’s digital presences
-    - web content management / operating system agnostic.
+in conformance with the principles of Atomic design: http://patternlab.io/about.html.
+the “Look and feel” of Three’s digital presences
+the layout, fonts, colours and graphics of Three’s digital presences
+a“front-end”, “client-side” framework
+a CSS framework and a set of HTML markup patterns
+visual design components and patterns
+a visual language for Three’s digital presences
+web content management / operating system agnostic.
 
 ## Three’s Digital Library is not
     - a “styleguide” or “pattern library” to describe this resource - both have specific connotations and pre-formed      rules on how they work and are used.
