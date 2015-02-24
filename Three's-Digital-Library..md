@@ -4,4 +4,4 @@ Don’t use “styleguide” or “pattern library” to describe this resource 
 
 The Digital Library conforms to the principles of Atomic design: http://patternlab.io/about.html.
 
-We have documented our [atoms](atoms) and molecules and will work with other teams to build these out into organisms, pages and templates as the project evolves and as business requirements dictate.
+We have documented our [atoms](atoms) and [molecules](molecules) and will work with other teams to build these out into organisms, pages and templates as the project evolves and as business requirements dictate.
