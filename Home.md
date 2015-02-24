@@ -3,6 +3,14 @@ Digital Library is the name given to the resource containing all the elements of
 We have documented our [atoms](atoms) and [molecules](molecules) and will work with other teams to build these out into organisms, pages and templates as the project evolves and as business requirements dictate.
 
 ## Three’s Digital Library is
+- Logo
+
+    - Full version
+
+    - Text version
+
+- Typography
+
     - in conformance with the principles of Atomic design: http://patternlab.io/about.html.
     - the “Look and feel” of Three’s digital presences
     - the layout, fonts, colours and graphics of Three’s digital presences
