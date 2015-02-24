@@ -1,0 +1,1 @@
+![](https://github.com/ThreeUK/patternlibrary.three.co.uk/blob/master/wiki-images/Accordions-1.jpg)
