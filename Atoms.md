@@ -5,9 +5,9 @@
     - Text version
 
 - Typography
-    - Headings
+    - [Headings](https://github.com/ThreeUK/patternlibrary.three.co.uk/blob/master/source/_patterns/00-atoms/02-text/00-headings.mustache)
     - Body copy
-    - Lists
+    - [Lists](https://github.com/ThreeUK/patternlibrary.three.co.uk/tree/master/source/_patterns/00-atoms/03-lists)
     - Link styles
 
 - Colours
