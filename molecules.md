@@ -5,46 +5,31 @@
     - List pointers
     - Breadcrumbs
 
-Carousels
+- Carousels
+    - Various sizes
+    - Text or icon navigation
 
-­ Various sizes
+- Accordions
 
-­ Text or icon navigation
+- Tabs
+    - Traditional
+    - Slimline variant
 
-Accordions
+- Modal windows
 
-Tabs
+- Feature lists
+    - Large icon above title/text
+    - Small icon next to list
 
-­ Traditional
+- Full width blocks
+    - Hero feature (text + image/background in varying positions, animated?)
+    - Generic coloured block + elements
 
-­ Slimline variant
+- Banners
 
-Modal windows
+- Product preview
+    - Image + name, optional price/badges/button
 
-Feature lists
+- Article preview
+    - Image + headline, optional excerpt, stacked or left/right split.
 
-­ Large icon above title/text
-
-­ Small icon next to list
-
-Full width blocks
-
-­ Hero feature (text + image/background in varying positions, animated?)
-
-­ Generic coloured block + elements
-
-Banners
-
-Product preview
-
-­ Image + name, optional price/badges/button
-
-Article preview
-
-­ Image + headline, optional excerpt, stacked or left/right split.
-
-Scaffolding
-
-The grid
-
-Misc
