@@ -1,7 +1,5 @@
 - Logo
-
     - Full version
-
     - Text version
 
 - Typography
@@ -35,7 +33,7 @@
     - Simple
     - Responsive
 
--Imagery
+- Imagery
     - Products
     - Captioned
 
