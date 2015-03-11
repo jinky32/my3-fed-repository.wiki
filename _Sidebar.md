@@ -2,6 +2,10 @@
 * [[Home]]
 * [[Atoms]]
 * [[Molecules]]
+**Collaborate**
+* [[How to get started]]
+
+
 
 **Current Brand Guides**
 * [[Accordians]]
