@@ -3,4 +3,5 @@ The Digital Library will need to evolve in order to provide solutions to new req
 If your team or project:
 - Needs to create a new [organism](http://bradfrost.com/blog/post/atomic-web-design/#organisms), [template](http://bradfrost.com/blog/post/atomic-web-design/#templates) or [page](http://bradfrost.com/blog/post/atomic-web-design/#pages) please create a feature branch from Master.  Once you have finished development create a pull request and (subject to review) it will be merged into Master.
     - Each new organism etc is part of the large digital library and as such needs to be interoperable with the other patterns / pages / templates shown here.  For this reason when developing your new pattern please also show it in the context of a couple of pages / templates in order to demonstrate how well it fits.
-    - Text version
+- Finds an issue with a current pattern please raise an issue using the defined issue syntax and using the appropriate label.  
+    - If you want to suggest code that will resolve the issue you have raised please create a feature branch to do this and reference the issue number in the commit message.  One you are happy please send a pull request.
