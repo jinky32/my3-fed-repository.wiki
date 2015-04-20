@@ -33,3 +33,5 @@
 - Article preview
     - Image + headline, optional excerpt, stacked or left/right split.
 
+- Misc
+    - Billing pie charts
