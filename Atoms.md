@@ -16,29 +16,27 @@
     - Iconfont set - Refinement with Chris M. From this set user testing on which icons work best for particular purposes.  Start with current set and assuming they don't need redesigning.  Mark J to define UX activity in this area. 
     - Extended set - As above
 
-- Forms (Mel UX and Sammy detica tested a number of these previously).
-    - Input styles + labels - 
-    - Validation / error states
-    - Helpers / Info
-    - Password strength meter
-    - AJAX loading style
+- Forms (Mel UX and Sammy detica tested a number of these previously).  More UX work to be done.
+    - Input styles + labels - ((add in exact examples from patternlab - SB)) Need UX and design work.
+    - Validation / error states - Basics are in there.  More to be defined. UX and design.
+    - Tooltips - Basics are in there.  More to be defined. UX and design.
+    - Password strength meter - To be done. UX and Design
+    - AJAX loading style -  To be done. UX and Design
 
 - Buttons
-    - Text versions
-    - Icon variants
-    - Interaction animation
+    - Text versions - Basics complete.  Detica work needs to be included.  More design / UX work to user test possible alternatives.
+    - Icon variants - Basics complete.  Detica work needs to be included.  More design / UX work to user test possible alternatives.
+    - Interaction animation - To be done. UX and Design
 
 - Tables
-    - Simple
-    - Responsive
+    - Simple - Done.
+    - Responsive - One version drafted.  One version being worked on.  UX testing to be done.
 
 - Imagery
-    - Products
-    - Captioned
+    - Products - To be done
+    - Captioned - To be done
 
 - Video
-    - Static embed
-    - Placeholder loop
+    - Static embed - To be done
+    - Placeholder loop - To be done
 
-- Misc
-    - Billing pie charts
