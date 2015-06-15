@@ -4,6 +4,9 @@
 
 - Typography
     - [Headings](https://github.com/ThreeUK/patternlibrary.three.co.uk/blob/master/source/_patterns/00-atoms/02-text/00-headings.mustache) - No UX involvement required.  Headings need more looking at regarding sizing and breakpoints.  Size hierarchy not quite right at all breakpoints.  Experiment on a page we already have.
+      - UX: N/A
+      - Design: &#10003;
+      - Code: &#10003;
     - Body copy - Mobile size to be increased from 14px to 16px. No longer scaled down to 14px for mobile. Luc.
     - [Lists](https://github.com/ThreeUK/patternlibrary.three.co.uk/tree/master/source/_patterns/00-atoms/03-lists) - 95% done.  Definition list is still an oddity - there are two options but not yet sure which will be the default. No UX required.
     - Link styles - UX is required.  Current use around the site is inconsistent.  Create a a number of variations to be user tested.
